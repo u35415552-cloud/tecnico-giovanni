@@ -1,0 +1,287 @@
+Put your HTML text here<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="Z8EKLO46RGgH-qN-d15Z-yxe7KI-zgwaEBY9jlU2w0c" />
+<meta name="description" content="Pronto intervento 24/7 a Torino e provincia. Idraulico, elettricista e fabbro. Arrivo in 30-60 minuti, preventivo chiaro prima di iniziare. Tecnici qualificati, fattura e garanzia.">
+<meta name="theme-color" content="#c2410c">
+<meta name="apple-mobile-web-app-title" content="Tecnico Franco">
+<meta name="application-name" content="Tecnico Franco">
+<title>Pronto Intervento Torino | Idraulico, Elettricista, Fabbro H24 | Tecnico Franco</title>
+<link rel="canonical" href="https://tecnicofranco.it/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{
+"@context": "https://schema.org",
+"@type": "LocalBusiness",
+"name": "Tecnico Franco",
+"url": "https://tecnicofranco.it",
+"telephone": "+393338632590",
+"openingHours": "Mo-Su 00:00-24:00",
+"address": { "@type": "PostalAddress", "addressLocality": "Torino", "addressRegion": "TO", "addressCountry": "IT" }
+}</script>
+<style>
+:root { --font: "Poppins", system-ui, sans-serif; --primary: #ea580c; --primary-dark: #c2410c; --primary-light: #fb923c; --accent: #facc15; --dark: #1c1917; --gray: #57534e; --light: #fff7ed; --white: #fff; --success: #22c55e; --danger: #ef4444; --radius: 16px; --shadow: 0 10px 40px -10px rgba(234,88,12,.18); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font); color: var(--dark); line-height: 1.6; background: var(--white); }
+a { text-decoration: none; color: inherit; }
+.container { width: min(1140px, 92%); margin: 0 auto; }
+.view { display: none; } .view.active { display: block; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: .95rem; border: none; cursor: pointer; transition: all .2s; font-family: inherit; }
+.btn-primary { background: var(--primary); color: white; } .btn-primary:hover { background: var(--primary-dark); }
+.btn-whatsapp { background: #25d366; color: white; } .btn-whatsapp:hover { background: #1da851; }
+.btn-outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); } .btn-outline:hover { background: var(--primary); color: white; }
+.btn-lg { padding: 16px 28px; font-size: 1.05rem; }
+.site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255,255,255,.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(28,25,23,.06); }
+.site-header.scrolled { box-shadow: 0 4px 20px rgba(0,0,0,.08); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; cursor: pointer; }
+.logo-icon { width: 40px; height: 40px; background: linear-gradient(135deg, var(--primary), var(--primary-light)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; }
+.nav-links { display: flex; gap: 24px; list-style: none; }
+.nav-links a { font-weight: 500; font-size: .95rem; color: var(--gray); } .nav-links a:hover { color: var(--primary); }
+.header-cta { display: flex; align-items: center; gap: 10px; }
+.hero { padding: 140px 0 60px; background: linear-gradient(160deg, #fff7ed 0%, #fff 55%, #ffedd5 100%); }
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 50px; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 8px; background: white; border: 1px solid rgba(234,88,12,.2); padding: 8px 16px; border-radius: 999px; font-size: .875rem; font-weight: 600; color: var(--primary); margin-bottom: 20px; }
+.badge-dot { width: 8px; height: 8px; background: var(--success); border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+.hero h1 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+.hero h1 span { color: var(--primary); }
+.hero-lead { font-size: 1.05rem; color: var(--gray); margin-bottom: 28px; max-width: 500px; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+.hero-stats { display: flex; gap: 28px; flex-wrap: wrap; }
+.stat-value { font-size: 1.6rem; font-weight: 800; color: var(--primary); }
+.stat-label { font-size: .8rem; color: var(--gray); font-weight: 500; }
+.hero-card { background: white; border-radius: 24px; padding: 28px; box-shadow: var(--shadow); border: 1px solid rgba(28,25,23,.06); }
+.hero-card h3 { font-size: 1.1rem; margin-bottom: 16px; font-weight: 700; }
+.emergency-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.emergency-list a { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--light); border-radius: 12px; font-weight: 500; font-size: .95rem; cursor: pointer; transition: background .2s; }
+.emergency-list a:hover { background: #ffedd5; }
+.emergency-icon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+.trust-row { display: flex; flex-wrap: wrap; gap: 16px 28px; justify-content: center; margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(28,25,23,.06); }
+.trust-item { display: flex; align-items: center; gap: 6px; font-size: .9rem; font-weight: 600; }
+section { padding: 100px 0; }
+.section-header { text-align: center; max-width: 600px; margin: 0 auto 44px; }
+.section-header .label { display: inline-block; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--primary); margin-bottom: 10px; }
+.section-header h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 800; margin-bottom: 12px; }
+.section-header p { color: var(--gray); font-size: 1.05rem; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.service-card { background: white; border: 1px solid rgba(28,25,23,.06); border-radius: 20px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,.04); transition: all .25s ease; }
+.service-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px -12px rgba(234,88,12,.18); }
+.service-img { width: 100%; height: 200px; object-fit: cover; transition: transform .5s ease; }
+.service-card-content { padding: 24px 20px 28px; text-align: center; }
+.service-card h3 { font-size: 1.3rem; font-weight: 800; margin: 16px 0 8px; text-align: center; }
+.service-card p { color: var(--gray); font-size: .95rem; margin-bottom: 16px; }
+.service-card ul { list-style: none; margin-bottom: 20px; text-align: left; }
+.service-card ul li { padding: 5px 0; font-size: .9rem; display: flex; align-items: center; gap: 8px; }
+.service-card ul li::before { content: '✓'; color: var(--primary); font-weight: 700; }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 780px; margin: 0 auto; }
+.price-card { background: white; border: 1px solid rgba(28,25,23,.06); border-radius: 16px; padding: 28px 20px; text-align: center; }
+.price-card.featured { border-color: var(--primary); background: linear-gradient(180deg, #fff7ed, white); }
+.price-card .time { font-size: .85rem; font-weight: 600; color: var(--gray); margin-bottom: 6px; }
+.price-card .amount { font-size: 1.9rem; font-weight: 800; color: var(--primary); }
+.price-card .amount small { font-size: .85rem; color: var(--gray); }
+.price-note { text-align: center; color: var(--gray); font-size: .95rem; margin: 20px auto 0; max-width: 520px; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.step { text-align: center; }
+.step-number { width: 52px; height: 52px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.2rem; margin: 0 auto 14px; }
+.step h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+.step p { font-size: .9rem; color: var(--gray); }
+.why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.why-item { display: flex; gap: 14px; padding: 20px; background: white; border-radius: var(--radius); }
+.why-icon { width: 44px; height: 44px; background: var(--light); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+.why-item h4 { font-size: 1rem; font-weight: 700; margin-bottom: 3px; }
+.why-item p { font-size: .88rem; color: var(--gray); }
+.zones-bg { background: var(--dark); color: white; }
+.zones-bg .section-header .label { color: var(--primary-light); }
+.zones-bg .section-header p { color: #a8a29e; }
+.zones-list { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.zone-tag { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); padding: 8px 16px; border-radius: 999px; font-size: .9rem; }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.review-card { background: white; border: 1px solid rgba(28,25,23,.06); border-radius: var(--radius); padding: 22px; }
+.review-stars { color: var(--primary); margin-bottom: 8px; letter-spacing: 2px; }
+.cta-banner { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border-radius: 24px; padding: 48px 36px; text-align: center; }
+.faq-list { max-width: 700px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid rgba(28,25,23,.08); }
+.faq-question { width: 100%; text-align: left; background: none; border: none; padding: 18px 0; font-size: 1.05rem; font-weight: 600; color: var(--dark); cursor: pointer; display: flex; justify-content: space-between; font-family: inherit; }
+.faq-question span { color: var(--primary); font-size: 1.3rem; }
+.faq-item.open .faq-question span { transform: rotate(45deg); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height .3s; }
+.faq-item.open .faq-answer { max-height: 200px; }
+.faq-answer p { padding-bottom: 18px; color: var(--gray); }
+footer { background: var(--dark); color: #a8a29e; padding: 50px 0 24px; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 36px; margin-bottom: 32px; }
+.footer-brand .logo { color: white; margin-bottom: 12px; }
+.footer-col h4 { color: white; font-size: .9rem; margin-bottom: 12px; }
+.footer-col ul { list-style: none; } .footer-col ul li { margin-bottom: 8px; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding-top: 20px; display: flex; justify-content: space-between; font-size: .8rem; flex-wrap: wrap; }
+.float-wa { position: fixed; bottom: 28px; right: 28px; width: 56px; height: 56px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.6rem; z-index: 998; }
+.mobile-sticky-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: white; border-top: 1px solid rgba(28,25,23,.08); padding: 10px 14px; gap: 8px; z-index: 999; }
+.mobile-sticky-bar .btn { flex: 1; padding: 13px 10px; font-size: .85rem; border-radius: 12px; }
+.app-wrap { max-width: 480px; margin: 0 auto; padding: 20px 16px 100px; min-height: 100vh; background: var(--light); }
+.app-topbar { background: white; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 50; }
+.app-status { font-size: .8rem; font-weight: 600; color: var(--success); background: #dcfce7; padding: 6px 12px; border-radius: 999px; }
+.svc-card { background: white; border-radius: 14px; padding: 16px; display: flex; align-items: center; gap: 12px; cursor: pointer; margin-bottom: 10px; }
+.svc-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+.form-box { background: white; border-radius: 16px; padding: 22px; box-shadow: var(--shadow); }
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 5px; }
+.form-group input, .form-group textarea { width: 100%; padding: 12px 14px; border: 1.5px solid #e7e5e4; border-radius: 12px; font-size: 1rem; font-family: inherit; background: var(--light); }
+.summary-box { background: var(--light); border: 1px solid #fed7aa; border-radius: 10px; padding: 12px; margin-bottom: 16px; font-size: .9rem; }
+.back-link { background: none; border: none; color: var(--primary); font-weight: 600; cursor: pointer; margin-bottom: 14px; display: none; }
+.back-link.show { display: inline-flex; }
+.hidden { display: none !important; }
+@media (max-width: 900px) { .hero-grid, .services-grid, .pricing-grid, .reviews-grid { grid-template-columns: 1fr; } .steps { grid-template-columns: 1fr 1fr; } .why-grid, .footer-grid { grid-template-columns: 1fr; } .nav-links, .float-wa { display: none; } .mobile-sticky-bar { display: flex; } body.has-sticky { padding-bottom: 70px; } }
+@media (max-width: 600px) { .steps { grid-template-columns: 1fr; } .hero { padding: 110px 0 40px; } }
+</style>
+</head>
+<body class="has-sticky">
+<div id="view-sito" class="view active">
+<header class="site-header" id="header">
+<div class="container header-inner">
+<div class="logo" onclick="showView('sito')"><div class="logo-icon">F</div> Tecnico Franco</div>
+<nav>
+<ul class="nav-links"><li><a href="#servizi">Servizi</a></li><li><a href="#prezzi">Prezzi</a></li><li><a href="#come-funziona">Come funziona</a></li><li><a href="#zone">Zone</a></li><li><a href="#faq">FAQ</a></li></ul>
+</nav>
+<div class="header-cta"><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Richiedi intervento</a><a href="tel:3338632590" class="btn btn-outline" style="padding:10px 16px;">📞 Chiama</a></div>
+</div>
+</header>
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<div class="badge"><span class="badge-dot"></span> Operativi 24/7 · Torino e provincia</div>
+<h1>Pronto Intervento H24 a Torino – <span>idraulico, elettricista e fabbro</span></h1>
+<p class="hero-lead">Tecnico Franco – Pronto intervento idraulico, elettricista e fabbro a Torino e provincia. Arrivo in 30-60 minuti, preventivo chiaro, tecnici qualificati.</p>
+<div class="hero-ctas">
+<a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">🔧 Richiedi intervento</a>
+<a href="tel:3338632590" class="btn btn-outline btn-lg">📞 333 863 2590</a>
+<a href="https://wa.me/393338632590" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+<div class="hero-stats"><div><div class="stat-value">24/7</div><div class="stat-label">Sempre disponibili</div></div><div><div class="stat-value">30-60'</div><div class="stat-label">Tempo medio arrivo</div></div><div><div class="stat-value">1</div><div class="stat-label">Numero per 3 servizi</div></div></div>
+</div>
+<div class="hero-card">
+<h3>Quale emergenza hai?</h3>
+<ul class="emergency-list">
+<li><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco&servizio=idraulico" target="_blank" rel="noopener noreferrer"><div class="emergency-icon" style="background:#ffedd5">💧</div><div><strong>Idraulico</strong><br><small style="color:var(--gray)">Perdite, WC intasato, tubo rotto</small></div></a></li>
+<li><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco&servizio=elettricista" target="_blank" rel="noopener noreferrer"><div class="emergency-icon" style="background:#fef3c7">⚡</div><div><strong>Elettricista</strong><br><small style="color:var(--gray)">Blackout, salvavita, prese bruciate</small></div></a></li>
+<li><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco&servizio=fabbro" target="_blank" rel="noopener noreferrer"><div class="emergency-icon" style="background:#fee2e2">🔑</div><div><strong>Fabbro</strong><br><small style="color:var(--gray)">Porta chiusa, chiavi perse, serratura</small></div></a></li>
+</ul>
+<a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco" class="btn btn-primary btn-lg" style="width:100%" target="_blank" rel="noopener noreferrer">🔧 Richiedi intervento</a>
+</div>
+</div>
+</section>
+<section id="servizi">
+<div class="container">
+<div class="section-header"><span class="label">I nostri servizi</span><h2>Tre specializzazioni, un solo numero</h2><p>Interventi rapidi su impianti idraulici, elettrici e aperture porte. Preventivo chiaro prima di iniziare.</p></div>
+<div class="services-grid">
+<div class="service-card">
+<img class="service-img" src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" alt="Idraulico intervento rapido">
+<h3>Idraulico</h3>
+<div class="service-card-content"><p>Perdite, intasamenti e guasti idraulici con attrezzatura professionale a bordo.</p><ul><li>Perdita d'acqua e tubi rotti</li><li>WC e scarichi intasati</li><li>Rubinetti, boiler, caldaie</li><li>Ricerca perdite</li></ul><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco&servizio=idraulico" class="btn btn-outline" style="width:100%" target="_blank" rel="noopener noreferrer">Richiedi intervento</a></div>
+</div>
+<div class="service-card">
+<img class="service-img" src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=800&q=80" alt="Elettricista quadro elettrico">
+<h3>Elettricista</h3>
+<div class="service-card-content"><p>Tecnici abilitati per interventi su impianti elettrici civili, anche di notte.</p><ul><li>Blackout e salti di corrente</li><li>Salvavita e interruttori</li><li>Prese e quadri elettrici</li><li>Certificazioni</li></ul><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco&servizio=elettricista" class="btn btn-outline" style="width:100%" target="_blank" rel="noopener noreferrer">Richiedi intervento</a></div>
+</div>
+<div class="service-card">
+<img class="service-img" src="https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=800&q=80" alt="Fabbro apertura porte">
+<h3>Fabbro</h3>
+<div class="service-card-content"><p>Apertura porte e sostituzione serrature senza danni inutili.</p><ul><li>Porta chiusa / chiavi perse</li><li>Serrature bloccate o rotte</li><li>Cilindri europei</li><li>Serrande e basculanti</li></ul><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco&servizio=fabbro" class="btn btn-outline" style="width:100%" target="_blank" rel="noopener noreferrer">Richiedi intervento</a></div>
+</div>
+</div>
+</div>
+</section>
+<section id="prezzi" style="background:var(--light)">
+<div class="container">
+<div class="section-header"><span class="label">Trasparenza</span><h2>Costo uscita chiaro e fisso</h2><p>Sai già quanto costa far arrivare il tecnico.</p></div>
+<div class="pricing-grid">
+<div class="price-card"><div class="time">Dalle 8:00 alle 16:00</div><div class="amount">50 € <small>+ IVA</small></div></div>
+<div class="price-card featured"><div class="time">Dalle 16:00 alle 22:00</div><div class="amount">75 € <small>+ IVA</small></div></div>
+<div class="price-card"><div class="time">Dalle 22:00 alle 8:00</div><div class="amount">100 € <small>+ IVA</small></div></div>
+</div>
+</div>
+</section>
+<section id="come-funziona">
+<div class="container">
+<div class="section-header"><span class="label">Il metodo</span><h2>Come funziona</h2></div>
+<div class="steps">
+<div class="step"><div class="step-number">1</div><h3>Ci contatti</h3><p>Chiami, scrivi o compili la richiesta dall'app.</p></div>
+<div class="step"><div class="step-number">2</div><h3>Preventivo chiaro</h3><p>Ti diciamo cosa serve prima che il tecnico parta.</p></div>
+<div class="step"><div class="step-number">3</div><h3>Arrivo sul posto</h3><p>Un tecnico attrezzato conferma la diagnosi.</p></div>
+<div class="step"><div class="step-number">4</div><h3>Lavoro garantito</h3><p>Risolviamo, rilasciamo fattura e garanzia.</p></div>
+</div>
+</div>
+</section>
+<section id="zone" class="zones-bg">
+<div class="container">
+<div class="section-header"><span class="label">Zone servite</span><h2>Torino e tutta la provincia</h2></div>
+<div class="zones-list"><span class="zone-tag">Airasca</span><span class="zone-tag">Alpignano</span><span class="zone-tag">Avigliana</span><span class="zone-tag">Beinasco</span><span class="zone-tag">Chieri</span><span class="zone-tag">Chivasso</span><span class="zone-tag">Collegno</span><span class="zone-tag">Grugliasco</span><span class="zone-tag">Ivrea</span><span class="zone-tag">Moncalieri</span><span class="zone-tag">Nichelino</span><span class="zone-tag">Orbassano</span><span class="zone-tag">Pinerolo</span><span class="zone-tag">Rivoli</span><span class="zone-tag">Settimo Torinese</span><span class="zone-tag">Trofarello</span><span class="zone-tag">Venaria Reale</span><span class="zone-tag">Vinovo</span></div>
+</div>
+</section>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand"><div class="logo"><div class="logo-icon">F</div> Tecnico Franco</div><p>Pronto intervento idraulico, elettricista e fabbro a Torino e provincia. 24/7.</p></div>
+<div class="footer-col"><h4>Servizi</h4><ul><li><a href="#servizi">Idraulico</a></li><li><a href="#servizi">Elettricista</a></li><li><a href="#servizi">Fabbro</a></li></ul></div>
+<div class="footer-col"><h4>Contatti</h4><ul><li><a href="tel:3338632590">📞 333 863 2590</a></li><li><a href="https://wa.me/393338632590" target="_blank" rel="noopener">💬 WhatsApp</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Tecnico Franco. Tutti i diritti riservati.</span><span>tecnicofranco.it</span></div>
+</div>
+</footer>
+<a href="https://wa.me/393338632590" class="float-wa" target="_blank" rel="noopener">💬</a>
+<div class="mobile-sticky-bar"><a href="tel:3338632590" class="btn btn-primary">📞 Chiama</a><a href="https://arrow-sapphire-birch-lunar.grok.me/?tecnico=franco" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Richiedi</a><a href="https://wa.me/393338632590" class="btn btn-whatsapp">💬</a></div>
+</div>
+
+<div id="view-app" class="view">
+<div class="app-topbar"><div class="logo" onclick="showView('sito')"><div class="logo-icon" style="width:34px;height:34px;font-size:1rem">F</div> Tecnico Franco</div><div class="app-status">Online 24/7</div></div>
+<div class="app-wrap">
+<button class="back-link" id="appBack" onclick="appBack()">← Indietro</button>
+<div id="app-home">
+<div class="sec-title">Cosa ti serve?</div>
+<div class="svc-card" onclick="selectService('idraulico')"><div class="svc-icon" style="background:#ffedd5">💧</div><div><h3>Idraulico</h3><p>Perdite, WC, tubi</p></div></div>
+<div class="svc-card" onclick="selectService('elettricista')"><div class="svc-icon" style="background:#fef3c7">⚡</div><div><h3>Elettricista</h3><p>Blackout, salvavita</p></div></div>
+<div class="svc-card" onclick="selectService('fabbro')"><div class="svc-icon" style="background:#fee2e2">🔑</div><div><h3>Fabbro</h3><p>Porta chiusa, serrature</p></div></div>
+</div>
+<div id="app-form" class="hidden">
+<div class="form-box">
+<h3>Richiedi intervento</h3>
+<div class="summary-box" id="formSummary"></div>
+<div class="form-group"><label>Nome *</label><input type="text" id="fNome" placeholder="Mario"></div>
+<div class="form-group"><label>Cognome *</label><input type="text" id="fCognome" placeholder="Rossi"></div>
+<div class="form-group"><label>Indirizzo *</label><input type="text" id="fIndirizzo" placeholder="Via e numero civico"></div>
+<div class="form-group"><label>Città *</label><input type="text" id="fCitta" placeholder="Torino"></div>
+<div class="form-group"><label>Nota / problema *</label><textarea id="fDettagli" placeholder="Descrivi il problema"></textarea></div>
+<div id="prezzoUscitaBox" style="margin-bottom:12px;font-weight:600;color:var(--primary)"></div>
+<button class="btn btn-whatsapp" style="width:100%" onclick="submitBooking('whatsapp')">💬 Invia su WhatsApp</button>
+</div>
+</div>
+<div id="app-ok" class="hidden"><div class="form-box" style="text-align:center"><h3>✅ Prenotazione ricevuta!</h3><div class="summary-box" id="okBox"></div><button class="btn btn-primary" onclick="showView('sito')">Torna al sito</button></div></div>
+</div>
+</div>
+
+<script>
+const WA = '393338632590';
+const SVC = { idraulico: 'Idraulico', elettricista: 'Elettricista', fabbro: 'Fabbro' };
+let curSvc = null, appHist = ['home'];
+function showView(name) { ['sito','app'].forEach(v => { const el = document.getElementById('view-' + v); if (el) { el.classList.toggle('active', v === name); el.style.display = v === name ? 'block' : 'none'; } }); window.scrollTo(0, 0); }
+function startApp(svc) { showView('app'); if (svc) selectService(svc); else showAppStep('home'); }
+function selectService(s) { curSvc = s; showAppStep('form'); appHist = ['home','form']; document.getElementById('formSummary').innerHTML = '<strong>' + SVC[s] + '</strong>'; }
+function getPrezzoUscita() { const h = new Date().getHours(); if (h >= 8 && h < 16) return { euro: 50, fascia: 'dalle 8 alle 16' }; if (h >= 16 && h < 22) return { euro: 75, fascia: 'dalle 16 alle 22' }; return { euro: 100, fascia: 'dalle 22 alle 8' }; }
+function showAppStep(step) { ['home','form','ok'].forEach(s => document.getElementById('app-' + s).classList.toggle('hidden', s !== step)); document.getElementById('appBack').classList.toggle('show', step !== 'home' && step !== 'ok'); if (step === 'form') { const p = getPrezzoUscita(); document.getElementById('prezzoUscitaBox').innerHTML = 'Costo uscita: ' + p.euro + ' € + IVA (' + p.fascia + ')'; } }
+function appBack() { appHist.pop(); showAppStep(appHist[appHist.length - 1] || 'home'); }
+function submitBooking(mode) {
+const nome = document.getElementById('fNome').value.trim(), cognome = document.getElementById('fCognome').value.trim(), ind = document.getElementById('fIndirizzo').value.trim(), citta = document.getElementById('fCitta').value.trim(), det = document.getElementById('fDettagli').value.trim();
+if (!nome || !cognome || !ind || !citta || !det) { alert('Compila tutti i campi.'); return; }
+const p = getPrezzoUscita();
+const msg = 'Richiesta da Tecnico Franco\nCiao, sono ' + nome + ' ' + cognome + '.\nIndirizzo: ' + ind + ', ' + citta + '\nProblema: ' + det + '\nAccetto uscita: ' + p.euro + ' € + IVA (' + p.fascia + ').';
+if (mode === 'whatsapp') window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg), '_blank');
+document.getElementById('okBox').innerHTML = '<strong>' + SVC[curSvc] + '</strong> - ' + nome + ' ' + cognome;
+showAppStep('ok');
+}
+window.addEventListener('scroll', () => { document.getElementById('header')?.classList.toggle('scrolled', window.scrollY > 20); });
+</script>
+</body>
+</html>
